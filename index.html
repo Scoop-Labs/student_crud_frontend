@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <!-- The character encoding for the document -->
+    <meta charset="UTF-8" />
+
+    <!-- Makes the website responsive (fits mobile, tablet, desktop) -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- The title that appears on the browser tab -->
+    <title>Student CRUD App</title>
+
+    <!-- Favicon (small icon on browser tab) -->
+    <link rel="shortcut icon" href="/assets/database.png" type="image/x-icon">
+
+    <link rel="stylesheet" href="/style.css">
+
+    <!-- Importing Google Fonts (Quicksand) for better typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+
+</head>
+
+<body>
+    <section class="app">
+
+        <article id="students-container">
+            <!-- Header section with title and "Create Student" button -->
+            <header>
+                <h2>Students List</h2>
+                <a href="/createStudent.html" class="createBtn">Create Student</a>
+            </header>
+
+            <!-- Table to display list of students  -->
+            <table class="student-table">
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Age</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+
+                <tbody id="students-list">
+                    <tr>
+                        <td>Laxmi</td>
+                        <td>25</td>
+                        <td class="actions">
+                            <!-- Link to Edit page, passing student data as state  -->
+                            <a href="/editStudent.html" class="editBtn">Edit</a>
+                            <!-- Delete button - removes student when clicked  -->
+                            <button class="deleteBtn">Delete</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Aruna</td>
+                        <td>22</td>
+                        <td class="actions">
+                            <!-- Link to Edit page, passing student data as state  -->
+                            <a href="/editStudent.html" class="editBtn">Edit</a>
+                            <!-- Delete button - removes student when clicked  -->
+                            <button class="deleteBtn">Delete</button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </article>
+
+    </section>
+
+
+    <script src="/index.js"></script>
+
+</body>
+
+</html>

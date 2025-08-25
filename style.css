@@ -1,0 +1,248 @@
+/* ================================
+  Global Reset
+================================ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ================================
+  Base Styles
+================================ */
+body {
+  background: #ffeef5;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* ================================
+   App Container
+   - Main white card container
+   - Centered with shadow and padding
+================================ */
+.app {
+  width: 50%;
+  margin: 35px auto;
+  background-color: #fff;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  border-radius: 12px;
+}
+
+/* ================================
+   Header Section
+   - Title + Create button alignment
+================================ */
+header {
+  margin: 20px 0px;
+  display: flex;
+  justify-content: space-between;
+}
+
+header > h2 {
+  font-size: 28px;
+  color: #2c3e50;
+}
+
+/* ================================
+   Create Button
+   - Pink button for adding new student
+   - Changes color on hover
+================================ */
+.createBtn {
+  background-color: #ff3576;
+  padding: 10px 20px;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: all 0.3s;
+}
+
+.createBtn:hover {
+  background-color: #ffb3d1;
+  color: #ff3576;
+}
+
+/* ================================
+   Student Table
+   - Styles for table, rows & headers
+================================ */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: center;
+}
+
+th {
+  padding: 10px;
+  background-color: #ff4f81;
+  color: white;
+}
+
+td {
+  padding: 10px;
+  background-color: #fff0f5;
+}
+
+/* ================================
+   Table Action Buttons
+   - Edit (pink outline) & Delete (pink solid)
+   - Hover effects included
+================================ */
+table .deleteBtn {
+  background-color: #ff3576;
+  padding: 6px 14px;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+table .deleteBtn:hover {
+  background-color: #ffb3d1;
+  color: #ff3576;
+}
+
+table .editBtn {
+  background-color: #ffb3d1;
+  padding: 4px 14px;
+  color: #ff3576;
+  border-radius: 6px;
+  margin-right: 20px;
+  cursor: pointer;
+  text-decoration: none;
+  font-size: 15px;
+  border: none;
+}
+
+table .editBtn:hover {
+  background: #ff3576;
+  color: white;
+}
+
+/* ================================
+   Form (Create & Edit Student)
+   - Input fields + buttons
+================================ */
+form {
+  padding: 25px;
+  text-align: center;
+}
+
+form input {
+  width: 100%;
+  padding: 10px;
+  margin: 15px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+  color: #222;
+}
+
+form input:focus {
+  border-color: #4cafef;
+  outline: none;
+}
+
+/* ---------- Form Buttons ---------- */
+
+/* Submit Button */
+form button {
+  margin: 10px;
+  padding: 10px 16px;
+  font-size: 15px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  color: white;
+  background: #ff3576;
+}
+
+form button:hover {
+  background: #ffb3d1;
+  color: #ff3576;
+}
+
+/* Cancel Button */
+form .btn2 {
+  background: #ffb3d1;
+  color: #ff3576;
+  padding: 10px 16px;
+  font-size: 15px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+form .btn2:hover {
+  background: #ff3576;
+  color: #fff;
+}
+
+/* ================================
+   Error Page 
+================================ */
+.error-container {
+  width: 50%;
+  margin: 35px auto;
+  background-color: #fff;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.error-container h1 {
+  font-size: 100px;
+  color: #ff3576;
+}
+
+.error-container p {
+  font-size: 50px;
+  color: #ff4f81;
+}
+
+.error-container a {
+  background-color: #ffb3d1;
+  color: #ff3576;
+  padding: 8px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 16px;
+  display: block;
+  margin: 50px;
+}
+
+.error-container a:hover {
+  background-color: #ff3576;
+  color: white;
+}
+
+/* ================================
+   Responsive Design
+   - Makes app container full width 
+     on small screens
+================================ */
+@media screen and (max-width: 800px) {
+  .app {
+    width: 90%;
+  }
+
+  .error-container {
+    width: 90%;
+  }
+
+  .error-container h1 {
+    font-size: 70px;
+  }
+
+  .error-container p {
+    font-size: 40px;
+  }
+
+  .error-container a {
+    margin: 30px;
+  }
+}

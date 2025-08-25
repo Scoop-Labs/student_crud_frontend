@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <!-- The character encoding for the document -->
+    <meta charset="UTF-8" />
+
+    <!-- Makes the website responsive (fits mobile, tablet, desktop) -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- The title that appears on the browser tab -->
+    <title>Student CRUD App</title>
+
+    <!-- Favicon (small icon on browser tab) -->
+    <link rel="shortcut icon" href="/assets/database.png" type="image/x-icon">
+
+    <link rel="stylesheet" href="/style.css">
+
+    <!-- Importing Google Fonts (Quicksand) for better typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+    <section class="app">
+
+        <article class="form-container">
+            <header>
+                <h2>Update Student</h2>
+            </header>
+
+            <!-- Form with pre-filled values (from state or fallback)  -->
+            <form onsubmit="updateStudent(event)">
+                <input type="text" name="name" required id="name" />
+                <br />
+                <input type="number" name="age" required id="age" />
+                <br />
+
+                <!-- Buttons: Submit update OR cancel and go back  -->
+                <button class="btn1" type="submit">Update Student</button>
+                <a href="/index.html" class="btn2">Cancel</a>
+            </form>
+        </article>
+
+    </section>
+
+    <script src="./index.js"></script>
+
+</body>
+
+</html>
